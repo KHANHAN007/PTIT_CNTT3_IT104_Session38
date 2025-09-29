@@ -1,0 +1,39 @@
+{
+  "books": [
+    {
+      "id": "1",
+      "title": "The Great Gatsby",
+      "author": "F. Scott Fitzgerald",
+      "year": 1925,
+      "category": "Fiction"
+    },
+    {
+      "id": "2",
+      "title": "To Kill a Mockingbird",
+      "author": "Harper Lee",
+      "year": 1960,
+      "category": "Fiction"
+    },
+    {
+      "id": "3",
+      "title": "1984",
+      "author": "George Orwell",
+      "year": 1949,
+      "category": "Dystopian"
+    },
+    {
+      "id": "4",
+      "title": "A Brief History of Time",
+      "author": "Stephen Hawking",
+      "year": 1988,
+      "category": "Science"
+    },
+    {
+      "id": "5",
+      "title": "The Art of War",
+      "author": "Sun Tzu",
+      "year": -500,
+      "category": "Philosophy"
+    }
+  ]
+}
